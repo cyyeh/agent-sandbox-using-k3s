@@ -1,0 +1,15 @@
+[tool.poetry]
+name = "python-runtime-sandbox"
+version = "0.1.0"
+description = ""
+authors = ["ChihYu Yeh <chihyu.jimmy.yeh@gmail.com>"]
+readme = "README.md"
+package-mode = false
+
+[tool.poetry.dependencies]
+python = ">=3.12,<3.13"
+agentic-sandbox = {git = "https://github.com/kubernetes-sigs/agent-sandbox.git", rev = "main", subdirectory = "clients/python/agentic-sandbox-client"}
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
